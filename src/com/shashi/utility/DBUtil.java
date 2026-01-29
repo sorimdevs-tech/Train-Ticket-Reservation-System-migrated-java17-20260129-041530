@@ -22,12 +22,12 @@ public class DBUtil {
 		}
 
 		try {
-			System.out.println(rb.getString("connectionString"));
-			System.out.println(rb.getString("username"));
-			System.out.println(rb.getString("password"));
+			System.out.println // TODO: Consider using a logging framework like SLF4J(rb.getString("connectionString"));
+			System.out.println // TODO: Consider using a logging framework like SLF4J(rb.getString("username"));
+			System.out.println // TODO: Consider using a logging framework like SLF4J(rb.getString("password"));
 			con = DriverManager.getConnection(rb.getString("connectionString"), rb.getString("username"),
 					rb.getString("password"));
-			System.out.println("Connection Success!!");
+			System.out.println // TODO: Consider using a logging framework like SLF4J("Connection Success!!");
 		} catch (SQLException e) {
 
 			e.printStackTrace();
